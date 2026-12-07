@@ -4,19 +4,3 @@
 @import url("../blocks/logo.css");
 @import url("../blocks/main.css");
 @import url("../blocks/footer.css");
-
-* {
-  box-sizing: border-box;
-}
-
-.page {
-  max-width: 1280px;
-  margin: 0 auto;
-}
-body {
-  margin: 0;
-  background-color: #292a2e;
-  color: #ffffff;
-  font-family: "Inter", Arial, sans-serif;
-  font-weight: 400;
-}

@@ -22,15 +22,19 @@ h1 {
 }
 
 .hero-banner {
-    width: 100%;
     display: block;
+    width: calc(100% - 80px);
+        max-width: 1080px;
+        height: auto;
     object-fit: cover;
+    margin: 0 auto;
 }
 
 /* Mobile: 320px até 543px */
 @media screen and (max-width: 543px) {
+
     /* Estilos para telemóveis */
-     h1 {
+    h1 {
         font-size: 536px;
     }
 
@@ -41,6 +45,7 @@ h1 {
 
 /* Tablet: 544px até 1023px */
 @media screen and (min-width: 544px) and (max-width: 1023px) {
+
     /* Estilos para tablets */
     h1 {
         font-size: 56px;

@@ -1,6 +1,7 @@
 .content {
   width: 100%;
 }
+
 .content__intro {
   width: calc(100% - 80px);
   max-width: 1080px;
@@ -28,7 +29,6 @@
   display: block;
   width: 100%;
   height: auto;
-  object-fit: cover;
   margin: 0 auto 90px;
 }
 
@@ -48,7 +48,7 @@
   font-weight: 900;
 }
 
-.content__content {
+.content__inner {
   display: flex;
   flex-direction: column;
   gap: 30px;

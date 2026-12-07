@@ -2,32 +2,16 @@
     box-sizing: border-box;
 }
 
-.page {
-    max-width: 1280px;
-    margin: 0 auto;
-}
-
-body {
-    margin: 0;
-    background-color: #292a2e;
-    color: #ffffff;
-    font-family: "Inter", Arial, sans-serif;
-    font-weight: 400;
-}
-
-.content {
-    width: 100%;
-}
 .main__intro {
     width: calc(100% - 80px);
-        max-width: 1080px;
+    max-width: 1080px;
         margin: 0 auto;
         text-align: center;
 }
 
 .main__title {
     max-width: 700px;
-        margin: 45px auto 20px;
+    margin: 45px auto 20px;
         font-size: 96px;
         line-height: 1;
         font-weight: 900;
@@ -35,7 +19,7 @@ body {
 
 .main__subtitle {
     max-width: 650px;
-        margin: 0 auto 65px;
+    margin: 0 auto 65px;
         font-size: 24px;
         line-height: 1.3;
         font-weight: 400;
@@ -43,7 +27,7 @@ body {
 
 .main__image {
     display: block;
-        width: 100%;
+    width: 100%;
         height: auto;
         object-fit: cover;
         margin: 0 auto 90px;
@@ -53,13 +37,13 @@ body {
 
 .main__about {
     width: calc(100% - 80px);
-        max-width: 1080px;
+    max-width: 1080px;
         margin: 0 auto 100px;
 }
 
 .main__about-title {
     max-width: 850px;
-        margin: 0 0 35px;
+    margin: 0 0 35px;
         font-size: 48px;
         line-height: 1.1;
         font-weight: 900;
@@ -67,26 +51,26 @@ body {
 
 .main__content {
     display: flex;
-        flex-direction: column;
+    flex-direction: column;
         gap: 30px;
 }
 
 .main__quote {
     max-width: 800px;
-        margin: 0;
+    margin: 0;
         font-size: 24px;
         line-height: 1.5;
 }
 
 .main__author {
     display: block;
-        text-align: right;
+    text-align: right;
         font-size: 18px;
 }
 
 .main__description {
     max-width: 100%;
-        font-size: 16px;
+    font-size: 16px;
         line-height: 1.6;
 }
 
@@ -99,7 +83,7 @@ body {
 @media screen and (min-width: 544px) and (max-width: 1023px) {
 
     .main__intro {
-            width: calc(100% - 64px);
+        width: calc(100% - 64px);
         }
 
         .main__title {
@@ -140,7 +124,7 @@ body {
 @media screen and (min-width: 320px) and (max-width: 543px) {
 
     .main__intro {
-            width: calc(100% - 40px);
+        width: calc(100% - 40px);
         }
 
         .main__title {

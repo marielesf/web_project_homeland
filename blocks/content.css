@@ -114,21 +114,26 @@
   flex: 1;
   min-width: 0;
 
-  font-size: 11px;
+  font-size: 18px;
   line-height: 1.35;
 }
 
 .content__artico .artigo-texto h3 {
-  font-size: 9px;
+  font-size: 72px;
   margin: 0 0 12px;
+  font-family: "Inter", sans-serif;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: 0.12em;
+    color: #AAAAAA;
 }
 
 .content__artico .artigo-texto p {
-  margin-bottom: 10px;
+  margin-bottom: 18px;
 }
 
 /* BOTÃO NFT */
-.content__artico .btn-nft {
+.content__artico .nft__button {
   display: inline-block;
   margin-top: 6px;
   padding: 5px 8px;
@@ -139,18 +144,8 @@
   box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
-.content__artico .btn-nft:hover {
+.content__artico .nft__button:hover {
   background-color: #005da8;
-}
-
-.content__artico .artigo-texto h3 {
-  font-family: "Inter", sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 100%;
-  letter-spacing: 0.12em;
-  margin: 0 0 12px;
-  color: #AAAAAA;
 }
 
 .content__artico .artigo-imagem img {
@@ -161,12 +156,8 @@
   filter: brightness(60%);
 }
 
-.content__artico .btn-nft {
+.content__artico .nft__button {
   transition: background-color 0.3s ease;
-}
-
-.content__artico .btn-nft:hover {
-  background-color: #005da8;
 }
 
 @media screen and (min-width: 544px) and (max-width: 1023px) {
@@ -207,6 +198,13 @@
     font-size: 14px;
   }
 
+    .artigo-texto h3 {
+      font-size: 42px;
+    }
+  
+    .artigo-texto p {
+      font-size: 16px;
+    }
 }
 
 @media screen and (min-width: 320px) and (max-width: 543px) {
@@ -265,4 +263,15 @@
   .content__description p {
     margin-bottom: 10px;
   }
+.artigo-texto h3 {
+  font-size: 32px;
+}
+
+.artigo-texto p {
+  font-size: 14px;
+}
+
+.content__artico {
+  flex-direction: column;
+}
 }

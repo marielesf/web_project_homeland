@@ -1,16 +1,13 @@
-/* DESKTOP */
 p {
     font-family: "Inter", sans-serif;
     font-weight: 400;
 }
 
-/* Texto a negrito */
 h2 {
     font-family: "Inter", sans-serif;
     font-weight: 700;
 }
 
-/* Títulos muito fortes */
 h1 {
     font-family: "Inter", sans-serif;
     font-weight: 900;
@@ -30,10 +27,8 @@ h1 {
     margin: 0 auto;
 }
 
-/* Mobile: 320px até 543px */
 @media screen and (max-width: 543px) {
 
-    /* Estilos para telemóveis */
     h1 {
         font-size: 536px;
     }
@@ -43,10 +38,8 @@ h1 {
     }
 }
 
-/* Tablet: 544px até 1023px */
 @media screen and (min-width: 544px) and (max-width: 1023px) {
 
-    /* Estilos para tablets */
     h1 {
         font-size: 56px;
     }

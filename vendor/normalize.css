@@ -5,7 +5,7 @@ p {
 
 h2 {
     font-family: "Inter", sans-serif;
-    font-weight: 700;
+    font-weight: 900;
 }
 
 h1 {
@@ -21,8 +21,8 @@ h1 {
 .hero-banner {
     display: block;
     width: calc(100% - 80px);
-        max-width: 1080px;
-        height: auto;
+    max-width: 1080px;
+    height: auto;
     object-fit: cover;
     margin: 0 auto;
 }
@@ -31,6 +31,10 @@ h1 {
 
     h1 {
         font-size: 536px;
+    }
+
+    h2 {
+        font-size: 42px;
     }
 
     p {
@@ -42,6 +46,10 @@ h1 {
 
     h1 {
         font-size: 56px;
+    }
+
+    h2 {
+        font-size: 32px;
     }
 
     p {
